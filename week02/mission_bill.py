@@ -17,8 +17,9 @@ if unit_koto == 0:
 elif unit_koto >= 1 and unit_koto <= 75:
     total_unit_cost = unit_koto * 5
 elif unit_koto >= 76 and unit_koto <= 200:
-    total_unit_cost = ((unit_koto - 75) * 5) + ((unit_koto - 75) * 7)
-
+    total_unit_cost = 75 * 5 + ((unit_koto - 75) * 7)
+elif unit_koto >= 201 and unit_koto <= 300:
+    total_unit_cost = (75 * 5) + (126 * 7) + ((unit_koto - 201) * 8)
 else:
     total_unit_cost = unit_koto * 10
 
