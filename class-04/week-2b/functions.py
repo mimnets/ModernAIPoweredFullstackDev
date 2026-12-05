@@ -9,8 +9,8 @@ b = sum()
 #####################
 
 def sum(value1,value2):
-    sum = value1 + value2
-    print(sum)
+    sum_value = value1 + value2
+    print(sum_value)
 
 
-sum(2,5)
+sum(20,5)
