@@ -22,3 +22,26 @@ def make_team(size="boro",sugar=2):
 tea = make_team(sugar=5)
 
 print(tea)
+
+# 
+
+def multi_value(*values):
+    total = 0
+
+    for v in values:
+        total = total + v
+
+    return total
+
+
+    multi_value(10,20,23)
+
+# dictionary
+
+def order(item,**notes):
+
+    print(f"order korlam {item}")
+    for key, value in notes.items():
+        print(f" - {key}, {value}")
+
+order("monir", cha = 2)
